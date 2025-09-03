@@ -1,10 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-$END$
+
+<header class="header">
+    <nav class="container">
+        <ul class="header__menu">
+            <li><a href="#offer" class="header__link active">Головна</a></li>
+            <li><a href="#about" class="header__link">Про мене</a></li>
+            <li><a href="#projects" class="header__link">Проєкти</a></li>
+            <li><a href="#work" class="header__link">Робота</a></li>
+            <li><a href="#contact" class="header__link">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section id="offer" class="offer">
+    <div class="container">
+        <h1 class="offer__title">Привіт! Я Frontend-розробник</h1>
+        <p class="offer__description">Створюю сучасні, адаптивні сайти з використанням HTML, CSS (SCSS) та JavaScript. Люблю чистий код і зрозумілий дизайн.</p>
+        <button class="button">Мої роботи</button>
+    </div>
+</section>
+
+
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section__title">Про мене</h2>
+        <p class="section__description">Маю досвід у створенні сайтів та веб-додатків. Працюю з адаптивною версткою, препроцесорами, бібліотеками JavaScript.</p>
+        <p class="section__description">Мета — створювати сайти, які приносять користь людям та бізнесам.</p>
+    </div>
+</section>
+
+
+<section id="projects" class="projects-section">
+    <div class="container">
+        <h2 class="section__title">Мої проєкти</h2>
+        <div class="projects">
+            <div class="projects__item">
+                <div class="projects__icon">💻</div>
+                <h3 class="projects__number">10+</h3>
+                <p class="projects__type">Сайтів</p>
+            </div>
+            <div class="projects__item">
+                <div class="projects__icon">📱</div>
+                <h3 class="projects__number">5+</h3>
+                <p class="projects__type">Мобільних версток</p>
+            </div>
+            <div class="projects__item">
+                <div class="projects__icon">🎨</div>
+                <h3 class="projects__number">15+</h3>
+                <p class="projects__type">Дизайнів</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="work" class="work">
+    <div class="container">
+        <h2 class="section__title">Моя робота</h2>
+        <div class="video">
+            <img src="#" alt="work sample" style="width:100%; display:block;">
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section__title">Зв'язатися зі мною</h2>
+        <form class="contact__form">
+            <label>
+                <input type="text" placeholder="Ваше ім'я" required>
+            </label>
+            <label>
+                <input type="email" placeholder="Email" required>
+            </label>
+            <label>
+                <textarea placeholder="Повідомлення" rows="4"></textarea>
+            </label>
+            <button type="submit" class="button">Надіслати</button>
+        </form>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2025 Simple Portfolio. Усі права захищено.</p>
+    </div>
+</footer>
 </body>
 </html>
